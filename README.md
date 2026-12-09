@@ -50,10 +50,8 @@ Languages used across my public repositories:
 - YouTube: https://www.youtube.com/@kawsar_forazi
 - Oentrix Store profile: https://store.oentrix.com/admin-profile/kawsarforazi
 - X: https://x.com/mdkawsarforazi
-- Oentrix on Instagram: https://www.instagram.com/oentrix/
-- Oentrix on X: https://x.com/oentrix
-- Oentrix on Telegram: https://t.me/Oentrix
 
 ## Contact
+Email: mdkawsarforazi.biz@gmail.com
 
 For Oentrix enquiries, email [support@oentrix.com](mailto:support@oentrix.com).
