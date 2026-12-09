@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Kawsar Forazi
 
-<!--
-**kawsarforazi/kawsarforazi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Founder of [Oentrix](https://oentrix.com) — building websites, AI tools and student utilities in Bangladesh.
 
-Here are some ideas to get you started:
+## What I work on
+- Websites and web apps for businesses and students
+- AI tools and automation
+- Student utilities, including NJAC TIMES
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Links
+- Website: https://oentrix.com/team/kawsarforazi
+- Organisation: https://github.com/oentrix
+- Facebook: https://www.facebook.com/kawsarforazi0
