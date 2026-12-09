@@ -45,6 +45,11 @@ Languages used across my public repositories:
 - Website: https://oentrix.com/team/kawsarforazi
 - Organisation: https://github.com/oentrix
 - Facebook: https://www.facebook.com/kawsarforazi0
+- TikTok: https://www.tiktok.com/@kawsar_forazi
+- Instagram: https://www.instagram.com/kawsar_forazi/
+- YouTube: https://www.youtube.com/@kawsar_forazi
+- Oentrix Store profile: https://store.oentrix.com/admin-profile/kawsarforazi
+- X: https://x.com/mdkawsarforazi
 - Oentrix on Instagram: https://www.instagram.com/oentrix/
 - Oentrix on X: https://x.com/oentrix
 - Oentrix on Telegram: https://t.me/Oentrix
