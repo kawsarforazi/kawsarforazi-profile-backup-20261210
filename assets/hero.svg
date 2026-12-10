@@ -1,20 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-label="Kawsar Forazi, founder of Oentrix, building websites, AI tools and student utilities in Bangladesh">
-<defs><linearGradient id="hero-line" x1="0" x2="1"><stop offset="0" stop-color="#247bff"/><stop offset="1" stop-color="#ff354f"/></linearGradient><pattern id="hero-dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#247bff" opacity=".28"/></pattern><style>
-text{font-family:Arial,Helvetica,sans-serif;fill:#f4f7ff}.mono{font-family:ui-monospace,Menlo,Consolas,monospace}.rise{animation:rise 1s ease both}.d1{animation-delay:.15s}.d2{animation-delay:.3s}.role{opacity:0;animation:cycle 12s linear infinite}.r2{animation-delay:3s}.r3{animation-delay:6s}.r4{animation-delay:9s}.ring{transform-origin:980px 245px;animation:spin 18s linear infinite}.pulse{animation:pulse 3s ease-in-out infinite}
-@keyframes rise{from{opacity:1;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
-@keyframes cycle{0%{opacity:0;transform:translateY(12px)}4%,21%{opacity:1;transform:translateY(0)}25%,100%{opacity:0;transform:translateY(-12px)}}
-@keyframes spin{to{transform:rotate(360deg)}}@keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-label="Hi, I am Kawsar Forazi, founder of Oentrix in Cumilla, Bangladesh, building websites, AI tools and student utilities">
+<defs><radialGradient id="glow-b" cx=".25" cy=".45" r=".65"><stop offset="0" stop-color="#123a7a"/><stop offset="1" stop-color="#070b16" stop-opacity="0"/></radialGradient><radialGradient id="glow-r" cx=".85" cy=".55" r=".55"><stop offset="0" stop-color="#5a1220"/><stop offset="1" stop-color="#070b16" stop-opacity="0"/></radialGradient><pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#247bff" opacity=".22"/></pattern><style>
+text{font-family:'Arial Narrow',Arial,Helvetica,sans-serif;fill:#f4f7ff}.mono{font-family:ui-monospace,Menlo,Consolas,monospace}.blue{fill:#247bff}.red{fill:#ff354f}.muted{fill:#c7d4f2}.dim{fill:#8fa5cc}.role{opacity:0;animation:cycle 12s linear infinite}.r2{animation-delay:3s}.r3{animation-delay:6s}.r4{animation-delay:9s}.ring{transform-origin:960px 320px;animation:spin 22s linear infinite}.float{animation:float 5s ease-in-out infinite}
+@keyframes cycle{0%{opacity:0;transform:translateY(10px)}4%,21%{opacity:1;transform:translateY(0)}25%,100%{opacity:0;transform:translateY(-10px)}}
+@keyframes spin{to{transform:rotate(360deg)}}@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}.role{opacity:0}.r1{opacity:1}}
 </style></defs>
-<rect width="1200" height="520" rx="30" fill="#070b16"/><rect width="1200" height="520" rx="30" fill="url(#hero-dots)"/><rect width="1200" height="8" fill="url(#hero-line)"/>
-<text x="64" y="78" class="mono rise" font-size="20" letter-spacing="4" fill="#7fb0ff">&gt; HELLO, I AM</text>
-<text x="60" y="190" class="rise d1" font-size="104" font-weight="900" letter-spacing="2">KAWSAR</text>
-<text x="60" y="292" class="rise d2" font-size="104" font-weight="900" letter-spacing="2" fill="#247bff">FORAZI<tspan fill="#ff354f">.</tspan></text>
-<g font-size="30" font-weight="700"><text x="64" y="352" class="role r1">Founder of Oentrix</text><text x="64" y="352" class="role r2">Building business websites</text><text x="64" y="352" class="role r3">Building AI tools and automation</text><text x="64" y="352" class="role r4">Building student utilities</text></g>
-<text x="64" y="402" font-size="24" fill="#c7d4f2">Building websites, AI tools and student utilities in Bangladesh.</text>
-<rect x="64" y="432" width="660" height="46" rx="23" fill="#0d1730" stroke="#247bff"/><text x="88" y="461" class="mono" font-size="16" fill="#c7d4f2">Cumilla, Bangladesh - @oentrix - oentrix.com/team/kawsarforazi</text>
-<g class="ring"><circle cx="980" cy="245" r="150" fill="none" stroke="#247bff" stroke-width="3" stroke-dasharray="14 18"/><circle cx="980" cy="95" r="10" fill="#ff354f"/></g>
-<circle cx="980" cy="245" r="118" fill="#0d1730" stroke="#ff354f" stroke-width="3" class="pulse"/>
-<text x="980" y="272" text-anchor="middle" font-size="92" font-weight="900">KF</text>
-<text x="980" y="322" text-anchor="middle" class="mono" font-size="18" letter-spacing="3" fill="#7fb0ff">@kawsarforazi</text>
+<rect width="1200" height="640" rx="28" fill="#070b16"/><rect width="1200" height="640" rx="28" fill="url(#glow-b)"/><rect width="1200" height="640" rx="28" fill="url(#glow-r)"/><rect width="1200" height="640" rx="28" fill="url(#dots)"/><rect x="1" y="1" width="1198" height="638" rx="28" fill="none" stroke="#22365e"/>
+<g class="mono" font-size="15" letter-spacing="3"><text x="56" y="52" class="dim">KF / FOUNDER OF OENTRIX</text><text x="1144" y="52" text-anchor="end" class="dim">CUMILLA, BANGLADESH</text></g><line x1="56" y1="72" x2="1144" y2="72" stroke="#22365e"/>
+<rect x="56" y="96" width="250" height="34" rx="17" fill="#0d1730" stroke="#247bff"/><circle cx="80" cy="113" r="6" fill="#ff354f"/><text x="96" y="119" class="mono" font-size="14" letter-spacing="2">FOUNDER @ OENTRIX</text>
+<text x="56" y="178" font-size="30" font-style="italic" class="muted">Hi there, I am</text>
+<text x="52" y="268" font-size="112" font-weight="900" letter-spacing="1">KAWSAR</text>
+<text x="52" y="372" font-size="112" font-weight="900" letter-spacing="1" class="blue">FORAZI</text><g fill="#ff354f"><path d="M470 330 l18 0 l-14 34 l-18 0 z"/><path d="M500 330 l18 0 l-14 34 l-18 0 z"/><path d="M530 330 l18 0 l-14 34 l-18 0 z"/></g>
+<text x="590" y="348" class="mono dim" font-size="15" letter-spacing="2">BUILD.</text><text x="590" y="372" class="mono dim" font-size="15" letter-spacing="2">PRACTICAL.</text>
+<g font-size="34" font-weight="700"><text x="56" y="440" class="role r1">Founder of Oentrix</text><text x="56" y="440" class="role r2">Building business websites</text><text x="56" y="440" class="role r3">Building AI tools and automation</text><text x="56" y="440" class="role r4">Building student utilities</text></g>
+<text x="56" y="482" class="mono muted" font-size="17">Websites, hosting and AI tools for businesses</text><text x="56" y="508" class="mono muted" font-size="17">and students in Bangladesh.</text>
+<line x1="56" y1="548" x2="700" y2="548" stroke="#22365e"/>
+<g class="mono"><text x="56" y="582" font-size="26" font-weight="700">14</text><text x="56" y="606" font-size="13" letter-spacing="2" class="dim">REPOSITORIES</text><text x="250" y="582" font-size="26" font-weight="700">162</text><text x="250" y="606" font-size="13" letter-spacing="2" class="dim">CONTRIBUTIONS / YEAR</text><text x="500" y="582" font-size="26" font-weight="700">6</text><text x="500" y="606" font-size="13" letter-spacing="2" class="dim">PINNED PROJECTS</text></g>
+<g class="ring"><circle cx="960" cy="320" r="168" fill="none" stroke="#247bff" stroke-width="2" stroke-dasharray="12 16" opacity=".8"/><circle cx="960" cy="152" r="9" fill="#ff354f"/></g>
+<g class="float"><rect x="838" y="188" width="244" height="264" rx="26" fill="#0d1730" stroke="#247bff" stroke-width="2"/><circle cx="960" cy="292" r="74" fill="#070b16" stroke="#ff354f" stroke-width="3"/><text x="960" y="322" text-anchor="middle" font-size="62" font-weight="900">KF</text><text x="960" y="408" text-anchor="middle" class="mono" font-size="15" letter-spacing="3" fill="#7fb0ff">@kawsarforazi</text></g>
+<rect x="838" y="478" width="244" height="64" rx="16" fill="#0d1730" stroke="#22365e"/><text x="960" y="506" text-anchor="middle" font-size="21" font-weight="800">FOUNDER / BUILDER</text><text x="960" y="530" text-anchor="middle" class="mono dim" font-size="13" letter-spacing="2">OENTRIX - CUMILLA, BD</text>
 </svg>
