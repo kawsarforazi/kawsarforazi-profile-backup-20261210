@@ -1,6 +1,6 @@
-![Kawsar Forazi, founder of Oentrix, building websites, AI tools and student utilities in Bangladesh](assets/hero.svg?v=1)
+![Kawsar Forazi, founder of Oentrix, building websites, AI tools and student utilities in Bangladesh](assets/hero.svg?v=2)
 
-![What Kawsar Forazi builds: business websites, AI tools and student utilities](assets/about-life.svg?v=1)
+![What Kawsar Forazi builds: business websites, AI tools and student utilities](assets/about-life.svg?v=2)
 
 I am the founder of **Oentrix**, a digital solutions company providing websites, hosting and AI tools. My work focuses on practical web products for businesses and students in Bangladesh, from business websites and web apps to AI tools, automation and student utilities.
 
