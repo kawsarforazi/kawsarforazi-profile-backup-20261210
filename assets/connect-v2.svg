@@ -6,7 +6,7 @@ text{font-family:'Arial Narrow',Arial,Helvetica,sans-serif;fill:#f4f7ff}.mono{fo
 </style></defs>
 <rect width="1200" height="600" rx="28" fill="#070b16"/><rect width="1200" height="600" rx="28" fill="url(#glow-b)"/><rect width="1200" height="600" rx="28" fill="url(#glow-r)"/><rect width="1200" height="600" rx="28" fill="url(#dots)"/><rect x="1" y="1" width="1198" height="598" rx="28" fill="none" stroke="#22365e"/>
 <text x="56" y="62" class="mono dim" font-size="15" letter-spacing="3">05 / CONNECT</text><text x="1144" y="62" text-anchor="end" class="mono dim" font-size="15">KF</text>
-<text x="56" y="178" font-size="92" font-weight="900">LET US</text><text x="56" y="272" font-size="92" font-weight="900" class="blue">CONNECT.</text>
+<text x="56" y="178" font-size="84" font-weight="900">LET US</text><text x="56" y="264" font-size="72" font-weight="900" class="blue">CONNECT.</text>
 <g class="nudge"><path d="M64 356 H330 M282 318 L338 356 L282 394" fill="none" stroke="#ff354f" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/></g>
 <text x="56" y="462" class="mono muted" font-size="17">Websites, AI tools and student utilities</text><text x="56" y="490" class="mono muted" font-size="17">from Cumilla, Bangladesh.</text>
 <text x="56" y="544" class="mono dim" font-size="15">Real clickable links are below this image.</text>
@@ -16,5 +16,5 @@ text{font-family:'Arial Narrow',Arial,Helvetica,sans-serif;fill:#f4f7ff}.mono{fo
 <g><rect x="520" y="312" width="624" height="64" rx="20" fill="#0a1226" stroke="#22365e"/><text x="552" y="353" font-weight="800" class="red">Instagram</text><text x="705" y="353">@kawsar_forazi</text></g>
 <g><rect x="520" y="388" width="624" height="64" rx="20" fill="#0a1226" stroke="#22365e"/><text x="552" y="429" font-weight="800" class="blue">YouTube</text><text x="680" y="429">@kawsar_forazi</text></g>
 <g><rect x="520" y="464" width="300" height="64" rx="20" fill="#0a1226" stroke="#22365e"/><text x="552" y="505" font-weight="800" class="red">X</text><text x="600" y="505">@mdkawsarforazi</text></g>
-<g><rect x="844" y="464" width="300" height="64" rx="20" fill="#0a1226" stroke="#22365e"/><text x="876" y="505" font-weight="800" class="blue">TikTok</text><text x="972" y="505">@kawsar_forazi</text></g></g>
+<g><rect x="844" y="464" width="300" height="64" rx="20" fill="#0a1226" stroke="#22365e"/><text x="876" y="505" font-weight="800" class="blue">TikTok</text><text x="988" y="505">@kawsar_forazi</text></g></g>
 </svg>
