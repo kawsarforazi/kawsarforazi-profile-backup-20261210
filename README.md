@@ -1,57 +1,29 @@
-# Kawsar Forazi
+![Kawsar Forazi, founder of Oentrix, building websites, AI tools and student utilities in Bangladesh](assets/hero.svg?v=1)
 
-**Founder of [Oentrix](https://github.com/oentrix)** · Cumilla, Bangladesh
-
-Building websites, AI tools and student utilities in Bangladesh.
-
-## About
+![What Kawsar Forazi builds: business websites, AI tools and student utilities](assets/about-life.svg?v=1)
 
 I am the founder of **Oentrix**, a digital solutions company providing websites, hosting and AI tools. My work focuses on practical web products for businesses and students in Bangladesh, from business websites and web apps to AI tools, automation and student utilities.
 
-## What I build
+![Tech stack: TypeScript, JavaScript, HTML5 and CSS3](assets/stack.svg?v=1)
 
-- **Business websites and web apps** — websites for businesses and organisations
-- **AI tools and automation** — practical AI products and prompt tooling
-- **Student utilities** — tools that support students with study and campus life
+### Things I've built
 
-## Featured projects
-
-| Project | What it is | Main language |
+| Project | What it does | Focus |
 | --- | --- | --- |
-| [OTX-PromptLab](https://github.com/kawsarforazi/OTX-PromptLab) | Oentrix PromptLab — a lab for AI prompts | TypeScript |
-| [NJAC---Crush-Confession-](https://github.com/kawsarforazi/NJAC---Crush-Confession-) | Crush & Confession site for Nimsar College students | TypeScript |
-| [Oentrix-StudyMode](https://github.com/kawsarforazi/Oentrix-StudyMode) | Oentrix StudyMode — a study mode tool for students | — |
-| [filpstudy](https://github.com/kawsarforazi/filpstudy) | filpstudy — a study utility for students | TypeScript |
-| [Zartashi-AI](https://github.com/kawsarforazi/Zartashi-AI) | Zartashi AI — a personal intelligent assistant | TypeScript |
-| [Oentrix-Intelligence](https://github.com/kawsarforazi/Oentrix-Intelligence) | Oentrix Intelligence — an intelligence tool by Oentrix | TypeScript |
-| [Oentrix organisation](https://github.com/oentrix) | The Oentrix organisation on GitHub, including its 15 website showcase repositories | — |
+| [OTX-PromptLab](https://github.com/kawsarforazi/OTX-PromptLab) | Oentrix PromptLab — a lab for AI prompts | AI tooling |
+| [NJAC---Crush-Confession-](https://github.com/kawsarforazi/NJAC---Crush-Confession-) | Crush & Confession site for Nimsar College students | Student community |
+| [Oentrix-StudyMode](https://github.com/kawsarforazi/Oentrix-StudyMode) | Oentrix StudyMode — a study mode tool for students | Student utility |
+| [filpstudy](https://github.com/kawsarforazi/filpstudy) | filpstudy — a study utility for students | Student utility |
+| [Zartashi-AI](https://github.com/kawsarforazi/Zartashi-AI) | Zartashi AI — a personal intelligent assistant | AI assistant |
+| [Oentrix-Intelligence](https://github.com/kawsarforazi/Oentrix-Intelligence) | Oentrix Intelligence — an intelligence tool by Oentrix | AI tooling |
+| [Oentrix organisation](https://github.com/oentrix) | The Oentrix organisation on GitHub, including its website repository | Organisation |
 
-## More public work
+**More public work:** [Oentrix-ecosystem](https://github.com/kawsarforazi/Oentrix-ecosystem) · [FaysalGadgetsHub](https://github.com/kawsarforazi/FaysalGadgetsHub) · [faysal-gadgets-hub](https://github.com/kawsarforazi/faysal-gadgets-hub) · [suhagfootwear](https://github.com/kawsarforazi/suhagfootwear) · [tfgamezone](https://github.com/kawsarforazi/tfgamezone)
 
-- [Oentrix-ecosystem](https://github.com/kawsarforazi/Oentrix-ecosystem) — Oentrix ecosystem
-- [FaysalGadgetsHub](https://github.com/kawsarforazi/FaysalGadgetsHub) — Faysal Gadgets Hub
-- [faysal-gadgets-hub](https://github.com/kawsarforazi/faysal-gadgets-hub) — Faysal Gadgets Hub website
-- [suhagfootwear](https://github.com/kawsarforazi/suhagfootwear) — footwear website
-- [tfgamezone](https://github.com/kawsarforazi/tfgamezone) — TF Game Zone
+![Kawsar Forazi ID card and GitHub figures as of 10 December 2026](assets/id-dashboard.svg?v=1)
 
-## Tech stack
+![Connect with Kawsar Forazi on his website, Facebook, Instagram, YouTube, X and TikTok](assets/connect.svg?v=1)
 
-Languages used across my public repositories:
+[Website](https://oentrix.com/team/kawsarforazi) · [Oentrix on GitHub](https://github.com/oentrix) · [Facebook](https://www.facebook.com/kawsarforazi0) · [Instagram — @kawsar_forazi](https://www.instagram.com/kawsar_forazi/) · [YouTube — @kawsar_forazi](https://www.youtube.com/@kawsar_forazi) · [X — @mdkawsarforazi](https://x.com/mdkawsarforazi) · [TikTok — @kawsar_forazi](https://www.tiktok.com/@kawsar_forazi)
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-
-## Links
-
-- Website: https://oentrix.com/team/kawsarforazi
-- Organisation: https://github.com/oentrix
-- Facebook: https://www.facebook.com/kawsarforazi0
-- TikTok: https://www.tiktok.com/@kawsar_forazi
-- Instagram: https://www.instagram.com/kawsar_forazi/
-- YouTube: https://www.youtube.com/@kawsar_forazi
-- Oentrix Store profile: https://store.oentrix.com/admin-profile/kawsarforazi
-- X: https://x.com/mdkawsarforazi
-
-## Contact
-Email: mdkawsarforazi.biz@gmail.com
-
-For Oentrix enquiries, email [support@oentrix.com](mailto:support@oentrix.com).
+Building practical web products for businesses and students in Bangladesh.
