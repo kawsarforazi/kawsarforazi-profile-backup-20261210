@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-label="Connect with Kawsar Forazi by email, website, Facebook, Instagram, YouTube, X and TikTok">
+<defs><radialGradient id="glow-b" cx=".2" cy=".45" r=".7"><stop offset="0" stop-color="#123a7a"/><stop offset="1" stop-color="#070b16" stop-opacity="0"/></radialGradient><radialGradient id="glow-r" cx=".9" cy=".5" r=".6"><stop offset="0" stop-color="#5a1220"/><stop offset="1" stop-color="#070b16" stop-opacity="0"/></radialGradient><pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#247bff" opacity=".22"/></pattern><style>
+text{font-family:'Arial Narrow',Arial,Helvetica,sans-serif;fill:#f4f7ff}.mono{font-family:ui-monospace,Menlo,Consolas,monospace}.blue{fill:#247bff}.red{fill:#ff354f}.muted{fill:#c7d4f2}.dim{fill:#8fa5cc}.nudge{animation:nudge 1.8s ease-in-out infinite}
+@keyframes nudge{0%,100%{transform:translateX(0)}50%{transform:translateX(16px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style></defs>
+<rect width="1200" height="600" rx="28" fill="#070b16"/><rect width="1200" height="600" rx="28" fill="url(#glow-b)"/><rect width="1200" height="600" rx="28" fill="url(#glow-r)"/><rect width="1200" height="600" rx="28" fill="url(#dots)"/><rect x="1" y="1" width="1198" height="598" rx="28" fill="none" stroke="#22365e"/>
+<text x="56" y="62" class="mono dim" font-size="15" letter-spacing="3">05 / CONNECT</text><text x="1144" y="62" text-anchor="end" class="mono dim" font-size="15">KF</text>
+<text x="56" y="178" font-size="92" font-weight="900">LET US</text><text x="56" y="272" font-size="92" font-weight="900" class="blue">CONNECT.</text>
+<g class="nudge"><path d="M64 356 H330 M282 318 L338 356 L282 394" fill="none" stroke="#ff354f" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="56" y="462" class="mono muted" font-size="17">Websites, AI tools and student utilities</text><text x="56" y="490" class="mono muted" font-size="17">from Cumilla, Bangladesh.</text>
+<text x="56" y="544" class="mono dim" font-size="15">Real clickable links are below this image.</text>
+<g font-size="25"><g><rect x="520" y="84" width="624" height="64" rx="20" fill="#0a1226" stroke="#22365e"/><text x="552" y="125" font-weight="800" class="blue">Email</text><text x="660" y="125">mdkawsarforazi.biz@gmail.com</text></g>
+<g><rect x="520" y="160" width="624" height="64" rx="20" fill="#0a1226" stroke="#22365e"/><text x="552" y="201" font-weight="800" class="red">Website</text><text x="680" y="201">oentrix.com/team/kawsarforazi</text></g>
+<g><rect x="520" y="236" width="624" height="64" rx="20" fill="#0a1226" stroke="#22365e"/><text x="552" y="277" font-weight="800" class="blue">Facebook</text><text x="700" y="277">kawsarforazi0</text></g>
+<g><rect x="520" y="312" width="624" height="64" rx="20" fill="#0a1226" stroke="#22365e"/><text x="552" y="353" font-weight="800" class="red">Instagram</text><text x="705" y="353">@kawsar_forazi</text></g>
+<g><rect x="520" y="388" width="624" height="64" rx="20" fill="#0a1226" stroke="#22365e"/><text x="552" y="429" font-weight="800" class="blue">YouTube</text><text x="680" y="429">@kawsar_forazi</text></g>
+<g><rect x="520" y="464" width="300" height="64" rx="20" fill="#0a1226" stroke="#22365e"/><text x="552" y="505" font-weight="800" class="red">X</text><text x="600" y="505">@mdkawsarforazi</text></g>
+<g><rect x="844" y="464" width="300" height="64" rx="20" fill="#0a1226" stroke="#22365e"/><text x="876" y="505" font-weight="800" class="blue">TikTok</text><text x="972" y="505">@kawsar_forazi</text></g></g>
+</svg>
