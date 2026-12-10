@@ -1,10 +1,10 @@
-![Kawsar Forazi, founder of Oentrix, building websites, AI tools and student utilities in Bangladesh](assets/hero.svg?v=2)
+<p align="center">
+  <img src="assets/hero.svg?v=3" alt="Hi, I am Kawsar Forazi, founder of Oentrix in Cumilla, Bangladesh, building websites, AI tools and student utilities" width="100%" />
+</p>
 
-![What Kawsar Forazi builds: business websites, AI tools and student utilities](assets/about-life.svg?v=2)
+<img src="assets/about-life.svg?v=3" alt="About Kawsar Forazi: from idea to product, building business websites, AI tools and student utilities" width="100%" />
 
-I am the founder of **Oentrix**, a digital solutions company providing websites, hosting and AI tools. My work focuses on practical web products for businesses and students in Bangladesh, from business websites and web apps to AI tools, automation and student utilities.
-
-![Tech stack: TypeScript, JavaScript, HTML5 and CSS3](assets/stack.svg?v=1)
+<img src="assets/stack.svg?v=3" alt="Tech stack: TypeScript, JavaScript, HTML5 and CSS3" width="100%" />
 
 ### Things I've built
 
@@ -20,10 +20,19 @@ I am the founder of **Oentrix**, a digital solutions company providing websites,
 
 **More public work:** [Oentrix-ecosystem](https://github.com/kawsarforazi/Oentrix-ecosystem) · [FaysalGadgetsHub](https://github.com/kawsarforazi/FaysalGadgetsHub) · [faysal-gadgets-hub](https://github.com/kawsarforazi/faysal-gadgets-hub) · [suhagfootwear](https://github.com/kawsarforazi/suhagfootwear) · [tfgamezone](https://github.com/kawsarforazi/tfgamezone)
 
-![Kawsar Forazi ID card and GitHub figures as of 10 December 2026](assets/id-dashboard.svg?v=1)
+<img src="assets/id-dashboard.svg?v=3" alt="Kawsar Forazi ID card and GitHub figures as of 10 December 2026" width="100%" />
 
-![Connect with Kawsar Forazi on his website, Facebook, Instagram, YouTube, X and TikTok](assets/connect.svg?v=1)
+<img src="assets/connect.svg?v=3" alt="Connect with Kawsar Forazi by email, website, Facebook, Instagram, YouTube, X and TikTok" width="100%" />
 
-[Website](https://oentrix.com/team/kawsarforazi) · [Oentrix on GitHub](https://github.com/oentrix) · [Facebook](https://www.facebook.com/kawsarforazi0) · [Instagram — @kawsar_forazi](https://www.instagram.com/kawsar_forazi/) · [YouTube — @kawsar_forazi](https://www.youtube.com/@kawsar_forazi) · [X — @mdkawsarforazi](https://x.com/mdkawsarforazi) · [TikTok — @kawsar_forazi](https://www.tiktok.com/@kawsar_forazi)
+<p align="center">
+  <a href="mailto:mdkawsarforazi.biz@gmail.com">Email</a> &nbsp;·&nbsp;
+  <a href="https://oentrix.com/team/kawsarforazi">Website</a> &nbsp;·&nbsp;
+  <a href="https://github.com/oentrix">Oentrix on GitHub</a> &nbsp;·&nbsp;
+  <a href="https://www.facebook.com/kawsarforazi0">Facebook</a> &nbsp;·&nbsp;
+  <a href="https://www.instagram.com/kawsar_forazi/">Instagram</a> &nbsp;·&nbsp;
+  <a href="https://www.youtube.com/@kawsar_forazi">YouTube</a> &nbsp;·&nbsp;
+  <a href="https://x.com/mdkawsarforazi">X</a> &nbsp;·&nbsp;
+  <a href="https://www.tiktok.com/@kawsar_forazi">TikTok</a>
+</p>
 
-Building practical web products for businesses and students in Bangladesh.
+<p align="center"><sub>Building practical web products for businesses and students in Bangladesh.</sub></p>
