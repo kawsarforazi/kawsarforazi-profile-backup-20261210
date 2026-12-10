@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-label="Connect with Kawsar Forazi on his website, Facebook, Instagram, YouTube, X and TikTok">
+<defs><linearGradient id="connect-line" x1="0" x2="1"><stop offset="0" stop-color="#247bff"/><stop offset="1" stop-color="#ff354f"/></linearGradient><pattern id="connect-dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#247bff" opacity=".25"/></pattern><style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#f4f7ff}.mono{font-family:ui-monospace,Menlo,Consolas,monospace}.nudge{animation:nudge 1.8s ease-in-out infinite}
+@keyframes nudge{0%,100%{transform:translateX(0)}50%{transform:translateX(16px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style></defs>
+<rect width="1200" height="520" rx="30" fill="#070b16"/><rect width="1200" height="520" rx="30" fill="url(#connect-dots)"/><rect width="1200" height="8" fill="url(#connect-line)"/>
+<text x="64" y="110" class="mono" font-size="19" letter-spacing="4" fill="#7fb0ff">CONNECT</text>
+<text x="64" y="200" font-size="76" font-weight="900">LET US</text>
+<text x="64" y="282" font-size="76" font-weight="900" fill="#247bff">CONNECT<tspan fill="#ff354f">.</tspan></text>
+<g class="nudge"><path d="M70 360 H330 M285 325 L335 360 L285 395" fill="none" stroke="#ff354f" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="64" y="462" font-size="23" fill="#c7d4f2">Real clickable links are below this image.</text>
+<g font-size="25"><g><rect x="520" y="52" width="616" height="62" rx="20" fill="#0d1730" stroke="#247bff"/><text x="552" y="92" font-weight="800" fill="#247bff">Website</text><text x="700" y="92">oentrix.com/team/kawsarforazi</text></g>
+<g><rect x="520" y="130" width="616" height="62" rx="20" fill="#0d1730" stroke="#ff354f"/><text x="552" y="170" font-weight="800" fill="#ff354f">Facebook</text><text x="720" y="170">kawsarforazi0</text></g>
+<g><rect x="520" y="208" width="616" height="62" rx="20" fill="#0d1730" stroke="#247bff"/><text x="552" y="248" font-weight="800" fill="#247bff">Instagram</text><text x="725" y="248">@kawsar_forazi</text></g>
+<g><rect x="520" y="286" width="616" height="62" rx="20" fill="#0d1730" stroke="#ff354f"/><text x="552" y="326" font-weight="800" fill="#ff354f">YouTube</text><text x="700" y="326">@kawsar_forazi</text></g>
+<g><rect x="520" y="364" width="616" height="62" rx="20" fill="#0d1730" stroke="#247bff"/><text x="552" y="404" font-weight="800" fill="#247bff">X</text><text x="600" y="404">@mdkawsarforazi</text></g>
+<g><rect x="520" y="442" width="616" height="62" rx="20" fill="#0d1730" stroke="#ff354f"/><text x="552" y="482" font-weight="800" fill="#ff354f">TikTok</text><text x="680" y="482">@kawsar_forazi</text></g></g>
+</svg>
