@@ -20,9 +20,9 @@
 
 **More public work:** [Oentrix-ecosystem](https://github.com/kawsarforazi/Oentrix-ecosystem) · [FaysalGadgetsHub](https://github.com/kawsarforazi/FaysalGadgetsHub) · [faysal-gadgets-hub](https://github.com/kawsarforazi/faysal-gadgets-hub) · [suhagfootwear](https://github.com/kawsarforazi/suhagfootwear) · [tfgamezone](https://github.com/kawsarforazi/tfgamezone)
 
-<img src="assets/id-dashboard.svg?v=3" alt="Kawsar Forazi ID card and GitHub figures as of 10 December 2026" width="100%" />
+<img src="assets/id-dashboard-v2.svg" alt="Kawsar Forazi ID card and GitHub figures as of 10 December 2026" width="100%" />
 
-<img src="assets/connect.svg?v=3" alt="Connect with Kawsar Forazi by email, website, Facebook, Instagram, YouTube, X and TikTok" width="100%" />
+<img src="assets/connect-v2.svg" alt="Connect with Kawsar Forazi by email, website, Facebook, Instagram, YouTube, X and TikTok" width="100%" />
 
 <p align="center">
   <a href="mailto:mdkawsarforazi.biz@gmail.com">Email</a> &nbsp;·&nbsp;
